@@ -1,0 +1,15 @@
+# Python bytecode cache (auto-generated, safe to ignore)
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editor / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
